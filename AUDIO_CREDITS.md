@@ -1,0 +1,4 @@
+# Vehicle sound credits
+
+- Racing car engine sound loops — domasx2, CC0, https://opengameart.org/content/racing-car-engine-sound-loops . Original public-domain recording edits. Three pitch loops selected and normalized, mono/resampled as necessary and loop seam adjusted; mixed dynamically based on RPM/throttle. These are generic car sounds, not specific BMW recordings.
+- Car tire squeal / skid loop — audible-edge (Tom Haigh), loop edited/submitted by qubodup, CC BY 3.0, https://opengameart.org/content/car-tire-squeal-skid-loop ; original https://freesound.org/people/audible-edge/sounds/71739/ ; license https://creativecommons.org/licenses/by/3.0/ . Mono downsampled and normalized with loop seam adjustment, dynamically mixed from tire slip and speed.
